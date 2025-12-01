@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Aspiring fullstack developer building web, desktop, and mobile apps with **Next.js, React, Tauri, and React Native**.
-
 ---
 
 ## 🧩 About
@@ -23,15 +22,9 @@ Aspiring fullstack developer building web, desktop, and mobile apps with **Next.
 - Focused on clean architecture and user-friendly interfaces
 - Exploring cross-platform development and modern web tech
 - Open to collaborations and interesting tech projects
-
 ---
 
 ## 🛠️ Technologies & Stack
-
-**Languages**
-- TypeScript / JavaScript, Rust
-- HTML5, CSS3
-
 **Frontend**
 - React
 - Next.js (App Router, SSR/SSG)
@@ -45,12 +38,9 @@ Aspiring fullstack developer building web, desktop, and mobile apps with **Next.
 
 **Databases & Infra**
 - PostgreSQL, Redis
-- Prisma
-- Docker, GitHub Actions
 ---
 
 ## 📫 Contact
-
 - Email: artyomyaskel@gmail.com
 - Telegram: @tetrogidrozhinkonat_kalia
 
